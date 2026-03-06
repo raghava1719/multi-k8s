@@ -7,3 +7,6 @@ jobs:
     steps:
       - name: echo-hello-world-step
         run: echo "hello-world"
+      - name: list all files
+        run: ls
+      
