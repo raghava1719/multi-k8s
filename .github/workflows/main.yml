@@ -1,0 +1,9 @@
+name: Test
+on:
+  workflow_dispatch:
+jobs:
+  echo-hello-world:
+    runs-on: ubuntu-slim
+    steps:
+      - name: echo-hello-world-step
+        run: echo "hello-world"
